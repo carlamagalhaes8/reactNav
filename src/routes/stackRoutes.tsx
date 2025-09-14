@@ -2,8 +2,8 @@ import { createStackNavigator } from "@react-navigation/stack";
 
 const { Screen, Navigator } = createStackNavigator();
 
-import HomeScreen from "../src/Screens/homeScreen";
-import GalleryScreen from "../src/Screens/galeryScreen";
+import HomeScreen from "../Screens/homeScreen";
+import GalleryScreen from "../Screens/galeryScreen";
 
 export function StackRoutes() {
     return(
