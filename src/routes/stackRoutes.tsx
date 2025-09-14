@@ -8,14 +8,14 @@ import GalleryScreen from "../Screens/galeryScreen";
 export function StackRoutes() {
     return(
         <Navigator>
-            <Screen>
+            <Screen
                 name="Home"
                 component={HomeScreen}
-            </Screen>
-            <Screen>
+            ></Screen>
+            <Screen
                 name="Gallery"
                 component={GalleryScreen}
-            </Screen>
+            ></Screen>
         </Navigator>
 
     )
