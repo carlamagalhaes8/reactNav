@@ -6,6 +6,7 @@ export default function HomeScreen() {
     return (
         <View style={{ flex: 1, backgroundColor: 'red'}}>
             <Text>Home Screen</Text>
+            <StatusBar style="auto" />
         </View>
     )
 }

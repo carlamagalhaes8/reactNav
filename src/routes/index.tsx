@@ -4,7 +4,8 @@ import { StackRoutes } from "./stackRoutes";
 
 // caixa de contextos
 export function Routes() {
+    return(
     <NavigationContainer>
         <StackRoutes></StackRoutes>
     </NavigationContainer>
-}
+)}
