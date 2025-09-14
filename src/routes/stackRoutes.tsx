@@ -11,10 +11,18 @@ export function StackRoutes() {
             <Screen
                 name="Home"
                 component={HomeScreen}
+                options={{ 
+                    title: 'Main menu', 
+                    headerTintColor:'blue' 
+                }}
             ></Screen>
             <Screen
                 name="Gallery"
                 component={GalleryScreen}
+                options={{
+                    title: 'Gallery',
+                    headerTintColor: 'blue'
+                }}
             ></Screen>
         </Navigator>
 
